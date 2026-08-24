@@ -104,5 +104,6 @@ Desktop.ini
 # ---------------------------------------------------------------------------
 # Claude Code
 # ---------------------------------------------------------------------------
-# Machine-local permissions; .claude/launch.json is shared and stays tracked.
-.claude/settings.local.json
+# Local tooling config for Claude Code. Nothing in the app, the build or the
+# tests reads it — it only tells the assistant how to start the dev servers.
+.claude/
