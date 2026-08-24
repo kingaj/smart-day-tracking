@@ -19,7 +19,7 @@ git clone <your-repo-url>
 ```
 
 ```bash
-cd SMARTTODO && npm install && npm run app:install
+cd smart-day-tracking && npm install && npm run app:install
 ```
 
 That's it. `app:install` builds the app, registers a background service so it's always available at
